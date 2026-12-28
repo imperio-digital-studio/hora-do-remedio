@@ -13,7 +13,7 @@ adb shell am start -W -n "$PKG/m.co.rh.id.a_medic_log.app.MainActivity"
 sleep 6
 adb shell pidof "$PKG" | tee pid.txt || { adb shell ps -A | grep -i remedio; adb logcat -d | grep -iE "fatal|exception|horadoremedio" | tail -n 60; exit 1; }
 adb shell dumpsys activity activities | grep -i -m1 "topResumedActivity" | tee resumed.txt || true
-adb exec-out uiautomator dump /dev/tty > ui-inicial.xml || adb shell uiautomator dump /sdcard/ui.xml && adb pull /sdcard/ui.xml ui-inicial.xml
+adb shell uiautomator dump /sdcard/ui.xml && adb pull /sdcard/ui.xml ui-inicial.xml
 grep -o 'text="[^"]*"' ui-inicial.xml | sort -u | tee textos-inicial.txt
 grep -q "Início" textos-inicial.txt
 grep -q "Apoiar o app" textos-inicial.txt
