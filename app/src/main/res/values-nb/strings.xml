@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">Medic Log</string>
+    <string name="app_name">Hora do Remédio</string>
     <string name="main_menu">Hovedmeny</string>
     <string name="back_to_previous_page">Tilbake til forrige side</string>
     <string name="title_home">Hjem</string>
@@ -267,7 +267,7 @@
     <string name="dialog_pdf_report_range_30_days">30 dager</string>
     <string name="dialog_pdf_report_range_90_days">90 dager</string>
     <string name="companion_promo_title">Vil du holde oversikt over medisinbeholdningen din?</string>
-    <string name="companion_promo_description">Personal Stuff, en app fra samme utvikler, holder oversikt over lagerbeholdning, utløpsdatoer og kjøp av gjenstandene dine. Den deler ingen data med Medic Log; sjekken skjer kun på denne enheten.</string>
+    <string name="companion_promo_description">Personal Stuff, en app fra samme utvikler, holder oversikt over lagerbeholdning, utløpsdatoer og kjøp av gjenstandene dine. Den deler ingen data med Hora do Remédio; sjekken skjer kun på denne enheten.</string>
     <string name="companion_promo_button">Se i F-Droid</string>
     <string name="companion_promo_button_github">Se på GitHub</string>
     <string name="companion_promo_dismiss">Skjul</string>
