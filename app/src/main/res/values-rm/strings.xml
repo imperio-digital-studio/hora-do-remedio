@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">Medic Log</string>
+    <string name="app_name">Hora do Remédio</string>
     <string name="main_menu">Menù principal</string>
     <string name="back_to_previous_page">Enavos a la pagina precedenta</string>
     <string name="title_home">Home</string>
@@ -267,7 +267,7 @@
     <string name="dialog_pdf_report_range_30_days">30 dis</string>
     <string name="dialog_pdf_report_range_90_days">90 dis</string>
     <string name="companion_promo_title">Vulais savair il stoc da voss medikaments?</string>
-    <string name="companion_promo_description">Personal Stuff, in\'app dal medem developer, registra il stoc, las datas da scadenza e las cumpras da vossas cosas. Ella na dividescha naginas datas cun Medic Log; la controlla ha lieu mo sin quest apparat.</string>
+    <string name="companion_promo_description">Personal Stuff, in\'app dal medem developer, registra il stoc, las datas da scadenza e las cumpras da vossas cosas. Ella na dividescha naginas datas cun Hora do Remédio; la controlla ha lieu mo sin quest apparat.</string>
     <string name="companion_promo_button">Mussar en F-Droid</string>
     <string name="companion_promo_button_github">Mussar sin GitHub</string>
     <string name="companion_promo_dismiss">Zuppar</string>
