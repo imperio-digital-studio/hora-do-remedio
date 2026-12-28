@@ -12,7 +12,6 @@ import m.co.rh.id.a_medic_log.R;
 import m.co.rh.id.a_medic_log.app.ui.component.AppBarSV;
 import m.co.rh.id.a_medic_log.app.ui.component.settings.LicensesMenuSV;
 import m.co.rh.id.a_medic_log.app.ui.component.settings.LogMenuSV;
-import m.co.rh.id.a_medic_log.app.ui.component.settings.LookupMenuSV;
 import m.co.rh.id.a_medic_log.app.ui.component.settings.NotificationMenuSV;
 import m.co.rh.id.a_medic_log.app.ui.component.settings.SecurityMenuSV;
 import m.co.rh.id.a_medic_log.app.ui.component.settings.ThemeMenuSV;
@@ -41,8 +40,6 @@ public class SettingsPage extends StatefulView<Activity> implements
         mStatefulViews.add(securityMenuSV);
         NotificationMenuSV notificationMenuSV = new NotificationMenuSV();
         mStatefulViews.add(notificationMenuSV);
-        LookupMenuSV lookupMenuSV = new LookupMenuSV();
-        mStatefulViews.add(lookupMenuSV);
         LogMenuSV logMenuSV = new LogMenuSV();
         mStatefulViews.add(logMenuSV);
         LicensesMenuSV licensesMenuSV = new LicensesMenuSV();
