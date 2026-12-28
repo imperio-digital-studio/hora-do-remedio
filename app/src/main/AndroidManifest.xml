@@ -6,11 +6,8 @@
         tools:overrideLibrary="m.co.rh.id.apoi_spreadsheet" />
 
     <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
-    <!-- INTERNET serves only the opt-in online drug-name lookup: when the
-         user enables it in Settings and taps "Scan barcode", the scanned
-         package code is matched against the NLM RxNorm service (US medicines).
-         No other feature of the app goes online. -->
-    <uses-permission android:name="android.permission.INTERNET" />
+    <!-- Hora do Remédio (Império Digital): SEM permissão de internet.
+         O app funciona 100% offline; os dados ficam só no aparelho. -->
     <!-- CAMERA serves only the barcode scanner on the medicine form; the
          scan page falls back to manual code entry when the permission is
          denied or the camera is unavailable -->
@@ -33,11 +30,6 @@
         android:name="android.permission.ACCESS_NETWORK_STATE"
         tools:node="remove" />
 
-    <!-- package visibility (API 30+) for the on-device check whether the
-         companion app is installed, which hides the home promo card -->
-    <queries>
-        <package android:name="m.co.rh.id.a_personal_stuff" />
-    </queries>
 
     <application
         android:name=".app.MainApplication"
@@ -65,7 +57,7 @@
         </activity>
         <provider
             android:name="androidx.core.content.FileProvider"
-            android:authorities="m.co.rh.id.a_medic_log.fileprovider"
+            android:authorities="br.com.imperiodigital.horadoremedio.fileprovider"
             android:exported="false"
             android:grantUriPermissions="true">
             <meta-data
