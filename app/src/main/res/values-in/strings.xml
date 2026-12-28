@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">Medic Log</string>
+    <string name="app_name">Hora do Remédio</string>
     <string name="main_menu">Menu utama</string>
     <string name="back_to_previous_page">Kembali ke halaman sebelumnya</string>
     <string name="title_home">Beranda</string>
@@ -262,7 +262,7 @@
     <string name="dialog_pdf_report_range_30_days">30 hari</string>
     <string name="dialog_pdf_report_range_90_days">90 hari</string>
     <string name="companion_promo_title">Ingin melacak stok obat Anda?</string>
-    <string name="companion_promo_description">Personal Stuff, aplikasi dari pengembang yang sama, melacak jumlah stok, tanggal kedaluwarsa, dan pembelian barang Anda. Tidak berbagi data dengan Medic Log; pemeriksaan hanya dilakukan di perangkat ini.</string>
+    <string name="companion_promo_description">Personal Stuff, aplikasi dari pengembang yang sama, melacak jumlah stok, tanggal kedaluwarsa, dan pembelian barang Anda. Tidak berbagi data dengan Hora do Remédio; pemeriksaan hanya dilakukan di perangkat ini.</string>
     <string name="companion_promo_button">Lihat di F-Droid</string>
     <string name="companion_promo_button_github">Lihat di GitHub</string>
     <string name="companion_promo_dismiss">Tutup</string>
