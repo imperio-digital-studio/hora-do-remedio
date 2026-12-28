@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">Medic Log</string>
+    <string name="app_name">Hora do Remédio</string>
     <string name="main_menu">Aðalvalmynd</string>
     <string name="back_to_previous_page">Til baka á fyrri síðu</string>
     <string name="title_home">Heim</string>
@@ -267,7 +267,7 @@
     <string name="dialog_pdf_report_range_30_days">30 dagar</string>
     <string name="dialog_pdf_report_range_90_days">90 dagar</string>
     <string name="companion_promo_title">Viltu fylgjast með birgðum lyfja þinna?</string>
-    <string name="companion_promo_description">Personal Stuff, forrit frá sama höfundi, fylgist með birgðum, fyrningardagsetningum og kaupum á hlutum þínum. Það deilir engum gögnum með Medic Log; athugunin fer aðeins fram á þessu tæki.</string>
+    <string name="companion_promo_description">Personal Stuff, forrit frá sama höfundi, fylgist með birgðum, fyrningardagsetningum og kaupum á hlutum þínum. Það deilir engum gögnum með Hora do Remédio; athugunin fer aðeins fram á þessu tæki.</string>
     <string name="companion_promo_button">Skoða í F-Droid</string>
     <string name="companion_promo_button_github">Skoða á GitHub</string>
     <string name="companion_promo_dismiss">Fela</string>
