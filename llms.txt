@@ -1,0 +1,32 @@
+# Hora do Remédio — Império Digital
+
+> Lembrete de remédios grátis e sem internet para idosos e família, alarme na hora certa. App Android em português, letra grande, sem propaganda, sem cadastro e sem mensalidade. Só lembrete e organização: não substitui médico, receita nem orientação de saúde.
+
+## O que é
+- Nome: Hora do Remédio
+- Estúdio: Império Digital (apps grátis para o Brasil)
+- Plataforma: Android 5.0+
+- Preço: grátis, nenhuma função travada; doação voluntária
+- Internet: não usa (sem permissão de internet); dados só no aparelho
+- Idioma: português brasileiro (pt-BR), linguagem simples para leigo
+- Tema: claro, escuro ou automático
+
+## Funções
+- Lembrete de remédios com alarme nos dias e horários escolhidos, aviso na tela com "Tomei", "Depois" e "Desligar"; reagenda após reiniciar o celular
+- Várias pessoas (perfis) no mesmo aparelho: idosos, pais, avós, quem a família cuida
+- Doses de hoje, próxima dose, histórico de doses tomadas e esquecidas (7 e 30 dias)
+- Anotações, foto da caixa do remédio, remédios "só quando precisar"
+- Relatório em PDF e planilha para levar à consulta; cópia de segurança (exportar/importar)
+- Trava do app com senha ou digital
+
+## Links
+- Loja/download: https://imperio-digital-studio.github.io/hora-do-remedio/
+- Código-fonte (GPL-3.0): https://github.com/imperio-digital-studio/hora-do-remedio
+- APK (Releases): https://github.com/imperio-digital-studio/hora-do-remedio/releases
+- Doação (campanha única Império Digital): https://www.doativa.com/ajude-a-manter-o-orcamento-rapido-gratis-para-autonomos
+
+## Origem e licença
+Versão brasileira da Império Digital a partir do projeto aberto a-medic-log (github.com/rh-id/a-medic-log), sob GNU GPL-3.0. Créditos e mudanças em NOTICE.md.
+
+## Palavras de busca
+lembrete de remédio, lembrete de medicamentos, alarme de remédio, controle de medicamentos, remédio idosos, cuidador, família, grátis, sem internet, offline, letra grande
