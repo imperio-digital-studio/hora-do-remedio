@@ -159,9 +159,9 @@ public class MedicineDetailPage extends BaseDetailPage implements Toolbar.OnMenu
         mButtonRemoveMedicineImage = removeMedicineImageButton;
         Button scanCodeButton = rootLayout.findViewById(R.id.button_scan_code);
         // the scanner serves the create flow only
-        if (!isUpdate()) {
-            scanCodeButton.setVisibility(View.VISIBLE);
-        }
+        // Hora do Remédio funciona sem internet: sem leitura de código
+        // com consulta online; o nome é escrito como está na caixa.
+        scanCodeButton.setVisibility(View.GONE);
         scanCodeButton.setOnClickListener(this);
         mButtonScanCode = scanCodeButton;
         Button addMedicineReminderButton = rootLayout.findViewById(R.id.button_add_medicine_reminder);
