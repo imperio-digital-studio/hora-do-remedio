@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">Medic Log</string>
+    <string name="app_name">Hora do Remédio</string>
     <string name="main_menu">Peamenüü</string>
     <string name="back_to_previous_page">Tagasi eelmisele lehele</string>
     <string name="title_home">Avaleht</string>
@@ -267,7 +267,7 @@
     <string name="dialog_pdf_report_range_30_days">30 päeva</string>
     <string name="dialog_pdf_report_range_90_days">90 päeva</string>
     <string name="companion_promo_title">Kas soovid jälgida oma ravimite varusid?</string>
-    <string name="companion_promo_description">Personal Stuff on sama arendaja rakendus, mis jälgib sinu esemete varusid, aegumiskuupäevi ja oste. See ei jaga andmeid Medic Logiga; kontroll toimub ainult selles seadmes.</string>
+    <string name="companion_promo_description">Personal Stuff on sama arendaja rakendus, mis jälgib sinu esemete varusid, aegumiskuupäevi ja oste. See ei jaga andmeid Hora do Remédioiga; kontroll toimub ainult selles seadmes.</string>
     <string name="companion_promo_button">Vaata F-Droidis</string>
     <string name="companion_promo_button_github">Vaata GitHubis</string>
     <string name="companion_promo_dismiss">Peida</string>
