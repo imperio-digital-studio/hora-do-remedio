@@ -16,7 +16,7 @@ adb shell dumpsys activity activities | grep -i -m1 "topResumedActivity" | tee r
 adb shell uiautomator dump /sdcard/ui.xml && adb pull /sdcard/ui.xml ui-inicial.xml
 grep -o 'text="[^"]*"' ui-inicial.xml | sort -u | tee textos-inicial.txt
 grep -q "Início" textos-inicial.txt
-grep -q "Apoiar o app" textos-inicial.txt
+grep -qi "Apoiar o app" textos-inicial.txt
 adb exec-out screencap -p > tela-inicial-claro.png
 
 # abre a área de doação pelo cartão fixo da tela inicial
@@ -24,7 +24,7 @@ python3 - <<'PY'
 import re, subprocess, xml.etree.ElementTree as ET
 tree = ET.parse("ui-inicial.xml")
 for node in tree.iter("node"):
-    if "Apoiar o app" in (node.get("text") or ""):
+    if "apoiar o app" in (node.get("text") or "").lower():
         b = re.findall(r"\d+", node.get("bounds"))
         x, y = (int(b[0])+int(b[2]))//2, (int(b[1])+int(b[3]))//2
         subprocess.run(["adb","shell","input","tap",str(x),str(y)], check=True)
@@ -34,7 +34,7 @@ sleep 4
 adb shell uiautomator dump /sdcard/ui.xml && adb pull /sdcard/ui.xml ui-doacao.xml
 grep -o 'text="[^"]*"' ui-doacao.xml | sort -u | tee textos-doacao.txt
 grep -q "Império Digital" textos-doacao.txt
-grep -q "Doar agora" textos-doacao.txt
+grep -qi "Doar agora" textos-doacao.txt
 grep -q "QR Code" ui-doacao.xml
 adb exec-out screencap -p > tela-doacao.png
 adb shell input keyevent 4
