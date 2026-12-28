@@ -1,7 +1,8 @@
 #!/usr/bin/env bash
 # Teste no emulador (Hora do Remédio): instala, abre, confere nome/pt-BR,
 # área de doação com QR, tema escuro e ausência de crash.
-set -euo pipefail
+set -euxo pipefail
+trap 'echo ===LOGCAT===; adb logcat -d | tail -n 120' ERR
 PKG=br.com.imperiodigital.horadoremedio
 APK=app/build/outputs/apk/debug/app-debug.apk
 
@@ -10,7 +11,7 @@ adb install -r "$APK" | tee install.txt
 adb shell pm grant "$PKG" android.permission.POST_NOTIFICATIONS || true
 adb shell am start -W -n "$PKG/m.co.rh.id.a_medic_log.app.MainActivity"
 sleep 6
-adb shell pidof "$PKG" | tee pid.txt
+adb shell pidof "$PKG" | tee pid.txt || { adb shell ps -A | grep -i remedio; adb logcat -d | grep -iE "fatal|exception|horadoremedio" | tail -n 60; exit 1; }
 adb shell dumpsys activity activities | grep -i -m1 "topResumedActivity" | tee resumed.txt || true
 adb exec-out uiautomator dump /dev/tty > ui-inicial.xml || adb shell uiautomator dump /sdcard/ui.xml && adb pull /sdcard/ui.xml ui-inicial.xml
 grep -o 'text="[^"]*"' ui-inicial.xml | sort -u | tee textos-inicial.txt
