@@ -8,7 +8,7 @@ APK=app/build/outputs/apk/debug/app-debug.apk
 adb wait-for-device
 adb install -r "$APK" | tee install.txt
 adb shell pm grant "$PKG" android.permission.POST_NOTIFICATIONS || true
-adb shell monkey -p "$PKG" -c android.intent.category.LAUNCHER 1 >/dev/null
+adb shell am start -W -n "$PKG/m.co.rh.id.a_medic_log.app.MainActivity"
 sleep 6
 adb shell pidof "$PKG" | tee pid.txt
 adb shell dumpsys activity activities | grep -i -m1 "topResumedActivity" | tee resumed.txt || true
@@ -42,7 +42,7 @@ sleep 2
 # tema escuro do sistema + reabrir
 adb shell cmd uimode night yes || adb shell cmd uimode night-mode yes || true
 sleep 2
-adb shell monkey -p "$PKG" -c android.intent.category.LAUNCHER 1 >/dev/null
+adb shell am start -W -n "$PKG/m.co.rh.id.a_medic_log.app.MainActivity"
 sleep 5
 adb shell pidof "$PKG"
 adb exec-out screencap -p > tela-inicial-escuro.png
