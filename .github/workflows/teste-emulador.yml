@@ -46,7 +46,7 @@ jobs:
           profile: pixel_6
           disable-animations: true
           script: |
-            ./gradlew connectedDebugAndroidTest -Pandroid.testInstrumentationRunnerArguments.class=m.co.rh.id.a_medic_log.app.provider.component.MedicineReminderAlarmSchedulerTest,m.co.rh.id.a_medic_log.app.util.MedicineReminderNotificationBuilderTest,m.co.rh.id.a_medic_log.app.ui.LayoutInflationSmokeTest
+            ./gradlew :app:connectedDebugAndroidTest -Pandroid.testInstrumentationRunnerArguments.class=m.co.rh.id.a_medic_log.app.provider.component.MedicineReminderAlarmSchedulerTest,m.co.rh.id.a_medic_log.app.util.MedicineReminderNotificationBuilderTest,m.co.rh.id.a_medic_log.app.ui.LayoutInflationSmokeTest
             bash tool/teste_emulador.sh
       - uses: actions/upload-artifact@v4
         if: always()
