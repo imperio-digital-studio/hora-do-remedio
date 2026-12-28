@@ -26,11 +26,11 @@ android {
         }
     }
     defaultConfig {
-        applicationId "m.co.rh.id.a_medic_log"
+        applicationId "br.com.imperiodigital.horadoremedio"
         minSdk 21
         targetSdk 37
-        versionCode 34
-        versionName "2.6.0"
+        versionCode 100
+        versionName "1.0.0"
         vectorDrawables.useSupportLibrary true
 
         testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
@@ -42,6 +42,10 @@ android {
             proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
             if (System.getenv("SIGNING_KEY") != null) {
                 signingConfig signingConfigs.release
+            } else {
+                // APK da loja própria instalável sem chave secreta;
+                // F-Droid compila e assina a própria versão do código-fonte.
+                signingConfig signingConfigs.debug
             }
         }
     }
