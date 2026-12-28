@@ -351,10 +351,6 @@ public class HomePage extends StatefulView<Activity> implements RequireComponent
             mPrnQuickLogSV.dispose(activity);
             mPrnQuickLogSV = null;
         }
-        if (mPromoBannerSV != null) {
-            mPromoBannerSV.dispose(activity);
-            mPromoBannerSV = null;
-        }
         if (mSvProvider != null) {
             mSvProvider.dispose();
             mSvProvider = null;
@@ -498,7 +494,6 @@ public class HomePage extends StatefulView<Activity> implements RequireComponent
     public void onNavActivityResumed(Activity activity) {
         // re-check on every return to the app, so an installed companion
         // app or an elapsed dismiss cooldown is reflected right away
-        mPromoBannerSV.check();
     }
 
     private void startExportAllFlow() {
