@@ -1,0 +1,16 @@
+Hora do Remédio — lembrete de remédios grátis e sem internet para idosos e família, alarme na hora certa.
+
+Não esqueça mais nenhum remédio: cadastre a pessoa, o remédio e os horários, e o app avisa com alarme e aviso na tela. Letra grande, palavras simples, tudo em português.
+
+• Lembrete de medicamentos com alarme nos dias e horários escolhidos
+• Várias pessoas no mesmo celular: pai, mãe, avós, quem você cuida
+• Doses de hoje, próxima dose e histórico do que tomou ou esqueceu
+• Anotações, foto da caixa do remédio e remédios só quando precisar
+• Relatório em PDF e planilha para levar na consulta
+• Cópia de segurança para trocar de celular sem perder nada
+• Tema claro, escuro ou automático; trava com senha ou digital
+• Sem internet, sem propaganda, sem cadastro, sem mensalidade, nada travado
+
+Só lembrete e organização. Não substitui médico, receita nem orientação de saúde.
+
+App da Império Digital, código aberto (GPL-3.0). Grátis para sempre; quem quiser pode apoiar na campanha única de doação dentro do app.
