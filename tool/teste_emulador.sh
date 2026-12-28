@@ -2,7 +2,7 @@
 # Teste no emulador (Hora do Remédio): instala, abre, confere nome/pt-BR,
 # área de doação com QR, tema escuro e ausência de crash.
 set -euxo pipefail
-trap 'echo ===LOGCAT===; adb logcat -d | tail -n 120' ERR
+trap 'echo ===EXIT-INFO===; adb shell dumpsys activity exit-info br.com.imperiodigital.horadoremedio | head -n 60; echo ===CRASH===; adb logcat -d -b crash | tail -n 80; echo ===LOGCAT-APP===; adb logcat -d | grep -iE "horadoremedio|AndroidRuntime" | tail -n 80' ERR
 PKG=br.com.imperiodigital.horadoremedio
 APK=app/build/outputs/apk/debug/app-debug.apk
 
