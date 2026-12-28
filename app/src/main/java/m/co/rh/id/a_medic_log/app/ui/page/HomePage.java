@@ -40,7 +40,6 @@ import m.co.rh.id.a_medic_log.app.provider.component.AppNotificationHandler;
 import m.co.rh.id.a_medic_log.app.rx.RxDisposer;
 import m.co.rh.id.a_medic_log.app.rx.RxUtils;
 import m.co.rh.id.a_medic_log.app.ui.component.AppBarSV;
-import m.co.rh.id.a_medic_log.app.ui.component.PromoBannerSV;
 import m.co.rh.id.a_medic_log.app.ui.component.report.PrnQuickLogSV;
 import m.co.rh.id.a_medic_log.app.ui.component.report.TodayCardSV;
 import m.co.rh.id.a_medic_log.app.ui.page.common.PdfReportRangeSVDialog;
@@ -76,7 +75,7 @@ public class HomePage extends StatefulView<Activity> implements RequireComponent
     private static final String EXPORT_XLSX_MIME_TYPE =
             "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet";
     private static final String EXPORT_PDF_MIME_TYPE = "application/pdf";
-    private static final String EXPORT_ZIP_FILE_PREFIX = "a-medic-log-export-";
+    private static final String EXPORT_ZIP_FILE_PREFIX = "hora-do-remedio-export-";
     private static final String EXPORT_TIMESTAMP_FORMAT = "yyyyMMdd-HHmmss";
 
     @NavInject
@@ -87,8 +86,6 @@ public class HomePage extends StatefulView<Activity> implements RequireComponent
     private TodayCardSV mTodayCardSV;
     @NavInject
     private PrnQuickLogSV mPrnQuickLogSV;
-    @NavInject
-    private PromoBannerSV mPromoBannerSV;
     private boolean mIsDrawerOpen;
     private transient long mLastBackPressMilis;
 
@@ -141,7 +138,6 @@ public class HomePage extends StatefulView<Activity> implements RequireComponent
         mAppBarSV = new AppBarSV();
         mTodayCardSV = new TodayCardSV();
         mPrnQuickLogSV = new PrnQuickLogSV();
-        mPromoBannerSV = new PromoBannerSV();
         mReminderNavigationGate = new SerialBehaviorSubject<>(true);
     }
 
@@ -205,8 +201,14 @@ public class HomePage extends StatefulView<Activity> implements RequireComponent
         containerToday.addView(mTodayCardSV.buildView(activity, (ViewGroup) view));
         ViewGroup containerPrnQuickLog = view.findViewById(R.id.container_prn_quick_log);
         containerPrnQuickLog.addView(mPrnQuickLogSV.buildView(activity, (ViewGroup) view));
-        ViewGroup containerPromo = view.findViewById(R.id.container_promo);
-        containerPromo.addView(mPromoBannerSV.buildView(activity, (ViewGroup) view));
+        View donateHome = view.findViewById(R.id.button_donate_home);
+        donateHome.setOnClickListener(this);
+        android.widget.ImageView qrHome = view.findViewById(R.id.image_qr_home);
+        android.graphics.Bitmap qrBitmap =
+                m.co.rh.id.a_medic_log.app.util.DoacaoQr.gerar(560);
+        if (qrBitmap != null) {
+            qrHome.setImageBitmap(qrBitmap);
+        }
         Button addProfileButton = view.findViewById(R.id.button_add_profile);
         addProfileButton.setOnClickListener(this);
         Button addNoteButton = view.findViewById(R.id.button_add_note);
@@ -429,7 +431,7 @@ public class HomePage extends StatefulView<Activity> implements RequireComponent
             mNavigator.push(Routes.ADHERENCE_PAGE);
         } else if (id == R.id.menu_settings) {
             mNavigator.push(Routes.SETTINGS_PAGE);
-        } else if (id == R.id.menu_donation) {
+        } else if (id == R.id.menu_donation || id == R.id.button_donate_home) {
             mNavigator.push(Routes.DONATIONS_PAGE);
         } else if (id == R.id.button_add_profile) {
             mNavigator.push(Routes.PROFILE_DETAIL_PAGE);
