@@ -166,8 +166,8 @@
     <string name="adherence_previous">Anterior</string>
     <string name="adherence_next">Próximo</string>
     <string name="adherence_today">Hoje</string>
-    <string name="adherence_date_format">EEEE, d 'de' MMMM 'de' yyyy</string>
-    <string name="adherence_month_year_format">MMMM 'de' yyyy</string>
+    <string name="adherence_date_format">EEEE, d \'de\' MMMM \'de\' yyyy</string>
+    <string name="adherence_month_year_format">MMMM \'de\' yyyy</string>
     <string name="adherence_detail_scheduled">Horário marcado: %1$s</string>
     <string name="adherence_detail_taken_at">Tomou às: %1$s</string>
     <string name="adherence_detail_no_rows">Nenhuma dose neste dia</string>
